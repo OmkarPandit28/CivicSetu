@@ -245,6 +245,25 @@ export const Login = () => {
                   </p>
                   <p className="text-[10px] text-slate-400 mt-1">Admin@123</p>
                 </button>
+                
+                {/* Demo Officer */}
+                <button
+                  type="button"
+                  onClick={() => handleFillDemo('officer@civicsetu.gov.in', 'Officer@123')}
+                  className="p-2.5 rounded-xl border border-slate-200 dark:border-slate-800 hover:border-purple-500 dark:hover:border-purple-500 bg-slate-50/70 dark:bg-slate-800/40 text-left transition-all group"
+                >
+                  <div className="flex items-center justify-between text-xs font-semibold text-slate-900 dark:text-white mb-0.5">
+                    <span className="flex items-center gap-1.5">
+                      <ShieldCheck className="w-3.5 h-3.5 text-purple-600 dark:text-purple-400" />
+                      Officer
+                    </span>
+                  </div>
+                  <p className="text-[11px] text-slate-500 dark:text-slate-400 font-mono truncate">
+                    officer@...
+                  </p>
+                  <p className="text-[10px] text-slate-400 mt-1">Officer@123</p>
+                </button>
+
               </div>
             </div>
           </div>
