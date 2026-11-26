@@ -227,42 +227,7 @@ export const Login = () => {
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
-                {/* Demo Citizen */}
-                <button
-                  type="button"
-                  onClick={() => handleFillDemo('citizen1@example.com', 'Citizen@123')}
-                  className="p-2.5 rounded-xl border border-slate-200 dark:border-slate-800 hover:border-brand-500 dark:hover:border-brand-500 bg-slate-50/70 dark:bg-slate-800/40 text-left transition-all group"
-                >
-                  <div className="flex items-center justify-between text-xs font-semibold text-slate-900 dark:text-white mb-0.5">
-                    <span className="flex items-center gap-1.5">
-                      <User className="w-3.5 h-3.5 text-brand-600 dark:text-brand-400" />
-                      Citizen
-                    </span>
-                  </div>
-                  <p className="text-[11px] text-slate-500 dark:text-slate-400 font-mono truncate">
-                    citizen1@...
-                  </p>
-                  <p className="text-[10px] text-slate-400 mt-1">Citizen@123</p>
-                </button>
-
-                {/* Demo Officer */}
-                <button
-                  type="button"
-                  onClick={() => handleFillDemo('roads.officer1@civicsetu.gov.in', 'Officer@123')}
-                  className="p-2.5 rounded-xl border border-slate-200 dark:border-slate-800 hover:border-amber-500 dark:hover:border-amber-500 bg-slate-50/70 dark:bg-slate-800/40 text-left transition-all group"
-                >
-                  <div className="flex items-center justify-between text-xs font-semibold text-slate-900 dark:text-white mb-0.5">
-                    <span className="flex items-center gap-1.5">
-                      <HardHat className="w-3.5 h-3.5 text-amber-600 dark:text-amber-400" />
-                      Officer (PWD)
-                    </span>
-                  </div>
-                  <p className="text-[11px] text-slate-500 dark:text-slate-400 font-mono truncate">
-                    roads.officer1@...
-                  </p>
-                  <p className="text-[10px] text-slate-400 mt-1">Officer@123</p>
-                </button>
-
+                
                 {/* Demo Admin */}
                 <button
                   type="button"
