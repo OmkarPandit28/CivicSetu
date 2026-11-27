@@ -3,6 +3,11 @@
 > **Project-Based Learning (PBL) Prototype — Semester 5**  
 > An intelligent civic grievance routing and accountability bridge connecting citizens, ward officers, and municipal executives with automated AI classification, SLA-enforced escalations, and real-time public audit tracking.
 
+
+**Live Application:** https://civic-setu-theta.vercel.app/
+
+**Project Status:** Successfully Developed, Tested & Deployed.
+
 ---
 
 ## 1. Project Overview & Problem Statement
